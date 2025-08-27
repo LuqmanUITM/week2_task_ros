@@ -1,0 +1,15 @@
+path:        task2.bag
+version:     2.0
+duration:    51.2s
+start:       Jan 01 1970 07:30:35.30 (35.30)
+end:         Jan 01 1970 07:31:26.48 (86.48)
+size:        2.0 MB
+messages:    3081
+compression: none [3/3 chunks]
+types:       geometry_msgs/Twist   [9f195f881246fdfa2798d1d3eebca84a]
+             nav_msgs/Odometry     [cd5e73d190d741a2f92e81eda573aca7]
+             sensor_msgs/LaserScan [90c7ef2dc6895d81024acba2ac42f369]
+topics:      /cmd_vel   1290 msgs    : geometry_msgs/Twist  
+             /odom      1535 msgs    : nav_msgs/Odometry    
+             scan        256 msgs    : sensor_msgs/LaserScan
+
